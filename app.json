@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Calculo Mental",
+    "slug": "calculo-mental",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "splash": {
+      "backgroundColor": "#F5E9E2"
+    },
+    "plugins": [
+      "expo-audio"
+    ]
+  }
+}
